@@ -3,7 +3,7 @@
 
 \section{Hasil validasi dan uji}
 
-Pelatihan penuh model Cahya dengan laju pembelajaran \(3 \times 10^{-4}\) mencapai WER dan CER validasi terendah secara bersamaan pada \textit{epoch} ke-9 (langkah 405). Pelatihan berhenti otomatis pada \textit{epoch} ke-14 (langkah 630) setelah lima evaluasi tanpa penurunan WER dengan waktu komputasi 60,3 menit. Karena kandidat WER terbaik dan CER terbaik berasal dari \textit{epoch} yang sama, kedua kriteria pemilihan tersebut menghasilkan bobot model yang identik \cite{repoasr}.
+Pelatihan penuh model Cahya dengan laju pembelajaran \(3 \times 10^{-4}\) mencapai WER dan CER validasi terendah secara bersamaan pada \textit{epoch} ke-9 (langkah 405). Pelatihan berhenti otomatis pada \textit{epoch} ke-14 (langkah 630) setelah lima evaluasi tanpa penurunan WER dengan waktu komputasi 60,3 menit. Karena kandidat WER terbaik dan CER terbaik berasal dari \textit{epoch} yang sama, kedua kriteria pemilihan tersebut menghasilkan bobot model yang identik.
 
 Pelatihan penuh model Indonesian NLP mencapai WER dan CER validasi terendah pada \textit{epoch} ke-14 (langkah 630). Penghentian dini mengakhiri pelatihan pada \textit{epoch} ke-19 (langkah 855) dengan total waktu 84,3 menit. Pada alur seleksi internal \kode{Trainer}, WER validasi turun dari \pct{58,13} pada \textit{epoch} pertama menjadi \pct{40,33} pada \textit{epoch} ke-14. Gambar~\ref{fig:kurva-latih} memperlihatkan perkembangan nilai kerugian (\textit{loss}), WER validasi, dan CER validasi sepanjang pelatihan model Indonesian NLP.
 
@@ -16,7 +16,7 @@ Pelatihan penuh model Indonesian NLP mencapai WER dan CER validasi terendah pada
 
 Pada Gambar~\ref{fig:kurva-latih}, kerugian latih menurun konsisten dari 15,42 pada awal pelatihan menjadi 2,76 pada \textit{epoch} ke-19. Kerugian validasi mencapai titik terendah 4,47 pada \textit{epoch} ke-3, lalu bergerak naik hingga 6,48 pada \textit{epoch} ke-14 meskipun WER dan CER validasi terus membaik. Perilaku ini lazim pada pelatihan CTC karena distribusi probabilitas keluaran menjadi semakin tajam seiring konvergensi model. Setelah \textit{epoch} ke-14, nilai WER validasi mendatar di kisaran \pct{41,17} hingga \pct{45,13}.
 
-Kedua model hasil penyetelan kemudian dievaluasi ulang pada 442 ujaran validasi menggunakan alur inferensi standar. Tabel~\ref{tab:hasil-utama} membandingkan metrik ketat, metrik tanpa aksen, dan pengenalan huruf \textit{é} antara kondisi \textit{zero-shot} dan hasil penyetelan pada himpunan validasi serta uji \cite{repoasr}.
+Kedua model hasil penyetelan kemudian dievaluasi ulang pada 442 ujaran validasi menggunakan alur inferensi standar. Tabel~\ref{tab:hasil-utama} membandingkan metrik ketat, metrik tanpa aksen, dan pengenalan huruf \textit{é} antara kondisi \textit{zero-shot} dan hasil penyetelan pada himpunan validasi serta uji.
 
 \begin{table}[!htbp]
   \centering\small
@@ -47,7 +47,7 @@ Pada 327 ujaran uji yang berasal dari empat penutur baru, model Indonesian NLP h
 
 \section{Contoh pengenalan ucapan}
 
-Tabel~\ref{tab:contoh-uji} menyajikan tujuh contoh transkripsi model Indonesian NLP hasil penyetelan pada himpunan uji \cite{repoasr}. Tiga baris pertama merupakan tiga berkas awal menurut urutan abjad untuk memberikan gambaran tanpa seleksi subjektif. Dua baris berikutnya mewakili sembilan ujaran uji yang berhasil dikenali sempurna dengan WER \pct{0,00}. Dua baris terakhir merupakan contoh ujaran dengan nilai CER tertinggi pada himpunan uji.
+Tabel~\ref{tab:contoh-uji} menyajikan tujuh contoh transkripsi model Indonesian NLP hasil penyetelan pada himpunan uji. Tiga baris pertama merupakan tiga berkas awal menurut urutan abjad untuk memberikan gambaran tanpa seleksi subjektif. Dua baris berikutnya mewakili sembilan ujaran uji yang berhasil dikenali sempurna dengan WER \pct{0,00}. Dua baris terakhir merupakan contoh ujaran dengan nilai CER tertinggi pada himpunan uji.
 
 \clearpage
 \begin{table}[!htbp]

@@ -3,7 +3,7 @@
 
 \section{Pola kesalahan dan kosakata}
 
-Rincian operasi edit tingkat kata dan karakter pada model Indonesian NLP dianalisis untuk mengidentifikasi sumber utama galat. Tabel~\ref{tab:komposisi-edit} memuat jumlah substitusi, penghapusan, dan penyisipan pada himpunan validasi serta himpunan uji sebelum dan sesudah penyetelan \cite{repoasr}.
+Rincian operasi edit tingkat kata dan karakter pada model Indonesian NLP dianalisis untuk mengidentifikasi sumber utama galat. Tabel~\ref{tab:komposisi-edit} memuat jumlah substitusi, penghapusan, dan penyisipan pada himpunan validasi serta himpunan uji sebelum dan sesudah penyetelan.
 
 \begin{table}[!htbp]
   \centering\small
@@ -28,7 +28,7 @@ Pada himpunan uji setelah penyetelan, terdapat 1.716 operasi edit kata terhadap 
 
 Pada tingkat karakter uji, jumlah substitusi (1.272 karakter) dan penghapusan (1.250 karakter) hampir seimbang, disertai 1.052 penyisipan dari total 24.258 karakter rujukan. Perbedaan satu huruf saja pada dekode CTC tingkat karakter sudah cukup untuk mengubah satu kata menjadi substitusi kata penuh. Hal tersebut menjelaskan mengapa nilai WER uji (\pct{41,06}) hampir tiga kali lipat nilai CER uji (\pct{14,73}).
 
-Tabel~\ref{tab:kesalahan-kata} menampilkan pasangan substitusi, kata terhapus, dan kata tersisip yang paling sering muncul pada himpunan uji \cite{repoasr}. Pola galat kata tersebut terbagi ke dalam empat fenomena linguistik dan ortografis utama.
+Tabel~\ref{tab:kesalahan-kata} menampilkan pasangan substitusi, kata terhapus, dan kata tersisip yang paling sering muncul pada himpunan uji. Pola galat kata tersebut terbagi ke dalam empat fenomena linguistik dan ortografis utama.
 
 \begin{table}[!htbp]
   \centering\small
@@ -62,7 +62,7 @@ Pola ketiga adalah pertukaran dua arah antara huruf \textit{é} dan \textit{e}, 
 
 Pola keempat berkaitan dengan kata pengisi, partikel pendek, dan anomali anotasi. Pada korpus G04, gumaman \textit{ee} dan \textit{heumm} ditulis langsung sebagai kata biasa tanpa tanda kurung siku sehingga tidak terhapus oleh normalisasi \kode{v1}. Akibatnya, token \textit{ee} menjadi kata yang paling sering terhapus (29 kali) atau berubah menjadi \textit{e} dan \textit{a} (masing-masing 15 kali). Selain itu, kata bahasa Inggris \textit{the} (5 kali) dan \textit{in} (4 kali) muncul pada daftar kata terhapus karena beberapa rujukan penutur \kode{G04_S11} berisi kalimat bahasa Inggris meskipun audionya berbahasa Sunda.
 
-Pengaruh cakupan kosakata latih terhadap tingkat kesalahan kata disajikan pada Tabel~\ref{tab:kata-jarang} \cite{repoasr}. Himpunan latih memuat 2.201 kata unik. Setiap kata rujukan pada himpunan validasi dan uji dikelompokkan berdasarkan keberadaannya di dalam kosakata latih tersebut.
+Pengaruh cakupan kosakata latih terhadap tingkat kesalahan kata disajikan pada Tabel~\ref{tab:kata-jarang}. Himpunan latih memuat 2.201 kata unik. Setiap kata rujukan pada himpunan validasi dan uji dikelompokkan berdasarkan keberadaannya di dalam kosakata latih tersebut.
 
 \begin{table}[!htbp]
   \centering\small
@@ -85,7 +85,7 @@ Pada himpunan uji, sebanyak 723 dari 4.179 kata rujukan (\pct{17,30}) tidak pern
 
 \section{Variasi antarpenutur dan kondisi rekaman}
 
-Tingkat kesalahan juga bervariasi tajam menurut karakteristik penutur dan rekaman. Tabel~\ref{tab:kelompok-uji} merangkum WER dan CER beserta ukuran sampel (\(n\)) untuk setiap kelompok penutur, status penutur jati, label kualitas rekaman, dan rentang durasi pada himpunan validasi serta himpunan uji \cite{repoasr}.
+Tingkat kesalahan juga bervariasi tajam menurut karakteristik penutur dan rekaman. Tabel~\ref{tab:kelompok-uji} merangkum WER dan CER beserta ukuran sampel (\(n\)) untuk setiap kelompok penutur, status penutur jati, label kualitas rekaman, dan rentang durasi pada himpunan validasi serta himpunan uji.
 
 \begin{table}[!htbp]
   \centering\small

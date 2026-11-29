@@ -39,8 +39,8 @@ Ekstraktor fitur tujuh lapis konvolusi mengubah sampel gelombang menjadi urutan 
 \section{Model pralatih dan kosakata}
 
 \begin{description}
-  \item[Cahya.] \kode{cahya/wav2vec2-large-xlsr-sundanese}, revisi \kode{beffe9e905ecd0787c3e87f271f8df7142f23b5b}. Model ini telah disetel untuk bahasa Sunda. Kepala CTC bawaannya memiliki 29 keluaran dan kosakatanya belum memuat \textit{é}. Sebelum penyetelan pada korpus gabungan, token \textit{é} dan satu baris baru pada kepala CTC ditambahkan. Bobot keluaran yang sudah ada disalin, sedangkan baris tambahan diinisialisasi secara acak \cite{cahyamodel,cahyaresep,repoasr}.
-  \item[Indonesian NLP.] \kode{indonesian-nlp/wav2vec2-indonesian-javanese-sundanese}, revisi \kode{e5e699fa5aa5bdce999276a90a29589587b58ac9}. Model ini telah disetel menggunakan data bahasa Indonesia, Jawa, dan Sunda. Kosakata bawaannya sudah memuat \textit{é} dan kepala CTC memiliki 30 keluaran. Oleh karena itu, model ini dapat disetel langsung tanpa perluasan kosakata \cite{nlpmodel,repoasr}.
+  \item[Cahya.] \kode{cahya/wav2vec2-large-xlsr-sundanese}, revisi \kode{beffe9e905ecd0787c3e87f271f8df7142f23b5b}. Model ini telah disetel untuk bahasa Sunda. Kepala CTC bawaannya memiliki 29 keluaran dan kosakatanya belum memuat \textit{é}. Sebelum penyetelan pada korpus gabungan, token \textit{é} dan satu baris baru pada kepala CTC ditambahkan. Bobot keluaran yang sudah ada disalin, sedangkan baris tambahan diinisialisasi secara acak \cite{cahyamodel,cahyaresep}.
+  \item[Indonesian NLP.] \kode{indonesian-nlp/wav2vec2-indonesian-javanese-sundanese}, revisi \kode{e5e699fa5aa5bdce999276a90a29589587b58ac9}. Model ini telah disetel menggunakan data bahasa Indonesia, Jawa, dan Sunda. Kosakata bawaannya sudah memuat \textit{é} dan kepala CTC memiliki 30 keluaran. Oleh karena itu, model ini dapat disetel langsung tanpa perluasan kosakata \cite{nlpmodel}.
 \end{description}
 
 Kedua model hasil penyetelan memiliki 30 keluaran CTC. Token \kode{|} menandai batas kata. Token pengisi \kode{[PAD]} juga berfungsi sebagai \textit{blank} CTC. Token \kode{[UNK]} menandai karakter di luar kosakata.
@@ -66,4 +66,4 @@ Kedua model hasil penyetelan memiliki 30 keluaran CTC. Token \kode{|} menandai b
   \end{tabularx}
 \end{table}
 
-Konfigurasi pada Tabel~\ref{tab:konfigurasi} berasal dari \textit{notebook} penyetelan dan \kode{training_config.json} masing-masing model \cite{repoasr}. Enkoder Transformer dan kepala CTC tetap dilatih. Pembekuan hanya diterapkan pada ekstraktor fitur konvolusi.
+Konfigurasi pada Tabel~\ref{tab:konfigurasi} berasal dari \textit{notebook} penyetelan dan \kode{training_config.json} masing-masing model. Enkoder Transformer dan kepala CTC tetap dilatih. Pembekuan hanya diterapkan pada ekstraktor fitur konvolusi.
