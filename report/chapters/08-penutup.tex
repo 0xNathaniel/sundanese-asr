@@ -3,7 +3,7 @@
 
 \section{Kesimpulan}
 
-Penyetelan ulang model pralatih wav2vec 2.0 XLSR-53 berbasis CTC menggunakan 1.416 ujaran latih (127,64 menit audio dari 13 penutur) berhasil membangun sistem ASR bahasa Sunda untuk ujaran spontan. Penyesuaian normalisasi transkripsi \kode{v1} dan perluasan kepala CTC pada model Cahya memungkinkan kedua model mempertahankan perbedaan ortografis antara huruf \textit{e} dan \textit{é}. Hasil penapisan empat kandidat menunjukkan bahwa laju pembelajaran \(3 \times 10^{-4}\) memberikan konvergensi terbaik pada kedua model.
+Penyetelan ulang model \textit{pre-trained} wav2vec 2.0 XLSR-53 berbasis CTC menggunakan 1.416 ujaran latih (127,64 menit audio dari 13 penutur) berhasil membangun sistem ASR bahasa Sunda untuk ujaran spontan. Penyesuaian normalisasi transkripsi \kode{v1} dan perluasan kepala CTC pada model Cahya memungkinkan kedua model mempertahankan perbedaan ortografis antara huruf \textit{e} dan \textit{é}. Hasil penapisan empat kandidat menunjukkan bahwa laju pembelajaran \(3 \times 10^{-4}\) memberikan konvergensi terbaik pada kedua model.
 
 Pada himpunan validasi (442 ujaran dari empat penutur), penyetelan menurunkan WER model Cahya dari \pct{67,28} pada kondisi \textit{zero-shot} menjadi \pct{44,44} dan CER dari \pct{27,60} menjadi \pct{20,94}. Pada himpunan validasi yang sama, model Indonesian NLP mengalami penurunan WER yang lebih besar dari \pct{70,97} menjadi \pct{41,59} serta penurunan CER dari \pct{28,75} menjadi \pct{20,41}. Pada 327 ujaran uji dari empat penutur terpisah, model Indonesian NLP terpilih menurunkan WER dari \pct{66,57} menjadi \pct{41,06}, menurunkan CER dari \pct{22,96} menjadi \pct{14,73}, dan meningkatkan akurasi kata berhuruf \textit{é} dari \pct{0,00} menjadi \pct{74,65}.
 

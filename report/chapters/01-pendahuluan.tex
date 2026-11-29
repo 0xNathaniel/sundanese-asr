@@ -5,12 +5,12 @@
 
 Pengenalan ucapan otomatis (\textit{Automatic Speech Recognition} atau ASR) mengubah rekaman ucapan menjadi teks. Jumlah rekaman bahasa Sunda bertranskripsi dalam tugas ini terbatas. Ujaran spontan juga memuat kata pengisi, pengulangan, alih kode, dan variasi pengucapan. Perbedaan antara \textit{e} dan \textit{é} perlu dipertahankan agar penilaian mencerminkan ejaan transkripsi rujukan.
 
-Pada Fase 2, korpus kelompok dari Fase 1 digabungkan dengan korpus G04 untuk menyetel ulang model pralatih wav2vec 2.0. Representasi akustik dari model pralatih memberi titik awal ketika data lokal bertranskripsi terbatas \cite{baevski2020,conneau2021}.
+Pada Fase 2, korpus kelompok dari Fase 1 digabungkan dengan korpus G04 untuk menyetel ulang model \textit{pre-trained} wav2vec 2.0. Representasi akustik dari model \textit{pre-trained} memberi titik awal ketika data lokal bertranskripsi terbatas \cite{baevski2020,conneau2021}.
 
 \section{Tujuan}
 
 \begin{enumerate}
-  \item Membangun sistem ASR bahasa Sunda dengan menyetel ulang model wav2vec 2.0 berbasis CTC menggunakan pasangan audio dan transkripsi Fase 1.
+  \item Membangun sistem ASR bahasa Sunda dengan \textit{fine-tuning} model wav2vec 2.0 berbasis CTC menggunakan pasangan audio dan transkripsi Fase 1.
   \item Mengukur perubahan WER dan CER terhadap kondisi \textit{zero-shot} pada penutur yang terpisah dari data latih. Evaluasi ini juga membandingkan dua titik awal model pada data validasi.
   \item Menganalisis pola kesalahan pada data uji serta merumuskan perbaikan data, evaluasi, dan dekode.
 \end{enumerate}

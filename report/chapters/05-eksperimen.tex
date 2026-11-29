@@ -3,7 +3,7 @@
 
 \section{Model awal dan skenario penyetelan}
 
-Eksperimen dilakukan dalam tiga tahap berurutan pada pembagian data berbasis penutur yang sama. Tahap pertama mengukur kinerja awal (\textit{zero-shot}) kedua model pralatih pada 442 ujaran validasi tanpa pelatihan tambahan. Tahap kedua menapis empat kandidat laju pembelajaran selama lima \textit{epoch} untuk setiap model. Tahap ketiga menyetel penuh masing-masing model menggunakan laju pembelajaran terbaik hingga konvergen.
+Eksperimen dilakukan dalam tiga tahap berurutan pada pembagian data berbasis penutur yang sama. Tahap pertama mengukur kinerja awal (\textit{zero-shot}) kedua model \textit{pre-trained} pada 442 ujaran validasi tanpa pelatihan tambahan. Tahap kedua menapis empat kandidat laju pembelajaran selama lima \textit{epoch} untuk setiap model. Tahap ketiga menyetel penuh masing-masing model menggunakan laju pembelajaran terbaik hingga konvergen.
 
 Titik awal pertama adalah model Cahya yang sebelumnya disetel pada ujaran baca bahasa Sunda OpenSLR-44 \cite{cahyamodel,cahyaresep}. Kosakata aslinya belum memuat huruf \textit{é} sehingga satu token baru ditambahkan pada kepala CTC sebelum penyetelan. Titik awal kedua adalah model Indonesian NLP yang telah dilatih pada bahasa Indonesia, Jawa, dan Sunda \cite{nlpmodel}. Kosakata bawaannya sudah mencakup huruf \textit{é} sehingga arsitektur kepala keluarannya tidak diubah.
 

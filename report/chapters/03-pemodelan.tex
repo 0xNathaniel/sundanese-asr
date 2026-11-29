@@ -36,7 +36,7 @@ Ekstraktor fitur tujuh lapis konvolusi mengubah sampel gelombang menjadi urutan 
 \end{equation}
 
 \clearpage
-\section{Model pralatih dan kosakata}
+\section{Model \textit{pre-trained} dan kosakata}
 
 \begin{description}
   \item[Cahya.] \kode{cahya/wav2vec2-large-xlsr-sundanese}, revisi \kode{beffe9e905ecd0787c3e87f271f8df7142f23b5b}. Model ini telah disetel untuk bahasa Sunda. Kepala CTC bawaannya memiliki 29 keluaran dan kosakatanya belum memuat \textit{é}. Sebelum penyetelan pada korpus gabungan, token \textit{é} dan satu baris baru pada kepala CTC ditambahkan. Bobot keluaran yang sudah ada disalin, sedangkan baris tambahan diinisialisasi secara acak \cite{cahyamodel,cahyaresep}.
