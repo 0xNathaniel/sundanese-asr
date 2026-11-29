@@ -34,7 +34,7 @@ Gunakan perintah ini dari folder `report/`.
 python compile.py
 ```
 
-PDF draf tersedia di `report/build/main.pdf` dan log di `report/build/compile.log`. Setiap build berhasil menggantikan PDF sebelumnya.
+Skrip menyimpan hasil kompilasi sebagai `report/IF4071-Fase-2-Laporan-ASR-Bahasa-Sunda.pdf`. Setiap kompilasi yang berhasil memperbarui PDF tersebut.
 
 ## Overleaf
 

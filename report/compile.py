@@ -1,4 +1,4 @@
-"""Build the IF4071 collaboration draft with pdfLaTeX and BibTeX."""
+"""Build the IF4071 report with pdfLaTeX and BibTeX."""
 
 from pathlib import Path
 import shutil
@@ -16,7 +16,7 @@ def compile_report(report_dir: Path) -> Path:
             "Pasang TeX Live atau MiKTeX untuk menjalankan kompilasi."
         )
 
-    pdf_path = report_dir / "main.pdf"
+    pdf_path = report_dir / "IF4071-Fase-2-Laporan-ASR-Bahasa-Sunda.pdf"
     latex = [
         executables["pdflatex"],
         "-interaction=nonstopmode",
